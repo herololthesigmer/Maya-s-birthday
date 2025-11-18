@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Card</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --font-main: 'Poppins', sans-serif;
+    --heart-color: #d15b5b;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    background: #e27676; /* Same as the card color */
+    overflow: hidden;
+  }
+
+  .card {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0;
+    background-color: #e27676;
+  }
+
+  /* Animated hearts background */
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.25;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20'><text x='0' y='15' font-size='16' fill='%23d15b5b'>❤</text></svg>");
+    background-repeat: repeat;
+    background-size: 24px 24px;
+    animation: moveHearts 10s linear infinite;
+  }
+
+  @keyframes moveHearts {
+    0% { background-position: 0 0; }
+    100% { background-position: 200px 200px; }
+  }
+
+  /* Header Section */
+  .header {
+    position: relative;
+    background: #a83d3d;
+    color: white;
+    text-align: center;
+    padding: 5vh 1vw;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    transition: transform 0.3s ease;
+  }
+
+  .header:hover {
+    transform: scale(1.03);
+  }
+
+  .header h1 {
+    font-family: var(--font-main);
+    font-size: clamp(6rem, 5vw, 3rem);
+    margin: 0;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,1);
+  }
+
+  .header p {
+    margin: -15px 0 0;
+    font-size: clamp(1.1rem, 1.5vw, 1rem);
+    font-family: var(--font-main);
+    text-shadow: 0px 0px 7px rgba(0,0,0,1);
+  }
+
+  /* Message Box */
+  .message-box {
+    position: absolute;
+    bottom: 5vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    height: 50%;
+    background: rgba(255,255,255,0.95);
+    border: 4px solid #a63c3c;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+  }
+
+  .message-box:hover {
+    transform: translateX(-50%) scale(1.03);
+  }
+  .message-box::before,
+  .message-box::after {
+    content: "🎀";
+    position: absolute;
+    font-size: 60px;
+  }
+
+  .message-box::before {
+    top: -20px;
+    left: -15px;
+    transform: rotate(-15deg);
+  }
+
+  .message-box::after {
+    bottom: -20px;
+    right: -15px;
+    transform: rotate(15deg);
+  }
+  
+   .message-box {
+  padding-top: 55px;
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-bottom: -50px;
+  }
+  
+  .message-box {
+  width: 80%; /* Adjust based on your desired space */
+  max-width: 1500px; /* Max width */
+  word-wrap: break-word; /* Wraps long words */
+  max-height: 400px; /* Set max height */
+  font-size: 17px; /* Text size */
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <h1>HAPPY BIRTHDAY!</h1>
+    <p>TO THE SWEETEST, KINDEST, AND MOST LOVING GIRL EVER (I SUCK AT CODE, I TRIED MY BEST 😭)</p>
+  </div>
+
+  <center>
+  <div class="message-box">
+    <!-- You can add message or image here --> um i dont really know how to write one of these birthday things so im just gonna write everything that comes to mind because i think its better if you know my honest thoughts directly so firstly HAPPY BIRTHADYYYYY :DDDDD my sweet angel is turning 18 years old which is kinda good kinda bad cause being 18 is really really peak but you can also get arrested from crimes now- either way im really happy to have someone like you in my life i genuinely hope and wish that i get to spend the rest of my life with you, youve been nothing but kind to me despite me being at best a 2/10 bf. I still remember the first time we had like one of those 2 hour conversations we full on nerded out about our hobbies, favourite shows, comcis etc etc and i still remember every single thing, I genuinely admire you and hope that you have a peaceful life because youve been through so much yourself and yet you still help others. I still remember when we called there was a few times where your friends called you because they were sad and you comforted and made them laugh so much and just hearing that gave me butterflies because honestly growing up in the place that i have grown up in i thought that people were just normally upset at eachother or hated eachother but meeting you changed my perspective on people as a whole. I know it sounds silly but it is genuinely how i feel, I love every single thing about you maya. I love how youre patient with others, i love how you make the people close to you feel comforted enough to open up to you, i love how you yourself arent scared of opening up when you need to, i love how strong you are and how much you respect yourself and others, i love how much you nerd out about shows or comics or movies that you like, i love the fact that you have enough self respect to tell others if theyre being rude or making you upset, i love how cute it is that you love being called nicknames, i love how adorable your dimples are when you smile, i love you and every single thing about you maya and i genuinely hope and pray that i can spend the rest of my life with you. If so ill be able to visit you in romania and we can eat as much of your favourite vanilla ice cream as you want and live together and watch movies and make dinner together and live together forever tho idk if thats looking too far into the future and im running out of space on this box but either way i do know that youre the only woman ill ever love like this and im proud and will always be proud of you. Happy birthday my love :D
+  </div>
+  </center>
+</div>
+
+</body>
+</html>
+
